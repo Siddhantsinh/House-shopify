@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - HOSUE - Single Property & Apartment Template</title>
+  <meta name="description" content="Meet Alex Roy, your dedicated real estate agent at HOSUE. Luxury apartments and single property services in Dallas, Texas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/hosue.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <!-- Logo -->
+      <a href="index.html" class="navbar-logo" id="navbar-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 9.5L12 3L21 9.5V20C21 20.5523 20.5523 21 20 21H15V15H9V21H4C3.44772 21 3 20.5523 3 20V9.5Z" fill="#1A4A3A" stroke="#1A4A3A" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="logo-text">HOSUE</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="navbar-nav" id="navbar-nav">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-a">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-a active">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a href="apartments.html" class="nav-a">Apartment</a>
+          </li>
+          <li class="nav-item">
+            <a href="blog.html" class="nav-a">Blogs</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-a">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right Icons -->
+      <div class="navbar-right">
+        <button class="icon-btn" aria-label="Search" id="search-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <div class="social-icons">
+          <a href="contact.html" class="social-btn" aria-label="Facebook" id="social-fb">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="contact.html" class="social-btn" aria-label="Google Plus" id="social-gplus">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 11v2h3.5c-.4 1.9-2 3-3.5 3-2.2 0-4-1.8-4-4s1.8-4 4-4c1 0 1.9.4 2.6 1l1.4-1.4C14.7 6.6 13.4 6 12 6c-3.3 0-6 2.7-6 6s2.7 6 6 6c3.3 0 5.7-2.5 5.7-6 0-.4 0-.7-.1-1H12zm9-2h-2V7h-2V9h-2v2h2v2h2v-2h2V9z"/>
+            </svg>
+          </a>
+          <a href="contact.html" class="social-btn" aria-label="LinkedIn" id="social-li">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="contact.html" class="social-btn" aria-label="YouTube" id="social-yt">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+              <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#fff"/>
+            </svg>
+          </a>
+        </div>
+        <!-- Hamburger -->
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <main>
+    <section class="about-hero" id="hero">
+      <!-- Left content pane -->
+      <div class="about-hero-left">
+        <h1 class="about-hero-title">About Agent</h1>
+        <div class="about-breadcrumbs">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-separator">&gt;</span>
+          <span>About Agent</span>
+        </div>
+      </div>
+
+      <!-- Right image panel with skewed diagonal crop -->
+      <div class="about-hero-right">
+        <img src="assets/images/collage_bg.png" alt="Luxury Suite Villa background preview">
+      </div>
+
+      <!-- Floating Property Badge Capsule -->
+      <div class="about-hero-card">
+        <img src="assets/images/collage_fg.png" alt="Luxury Suite Villa preview" class="about-hero-card-img">
+        <div class="about-hero-card-info">
+          <span class="about-hero-card-title">Luxury Suite Villa</span>
+          <span class="about-hero-card-price">$1.800,000</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REAL ESTATE AGENT SECTION ===== -->
+    <section class="overview-section" id="about">
+      <div class="overview-container">
+
+        <!-- LEFT: Image Collage -->
+        <div class="collage-wrap" id="collage-wrap">
+
+          <!-- Decorative SVG curves behind images -->
+          <svg class="collage-curves" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M -40,480 Q 200,60 520,280" stroke="#c8d5cc" stroke-width="1.5" fill="none"/>
+            <path d="M -20,500 Q 220,80 540,300" stroke="#dde6e2" stroke-width="1" stroke-dasharray="7,7" fill="none"/>
+            <path d="M -60,460 Q 180,40 500,260" stroke="#c8d5cc" stroke-width="1" fill="none"/>
+            <path d="M 20,440 Q 240,20 560,240" stroke="#e2ebe8" stroke-width="0.8" fill="none"/>
+          </svg>
+
+          <!-- Background image (left, behind) -->
+          <div class="collage-img collage-img--bg" id="collage-bg">
+            <img src="assets/images/collage_bg.png" alt="Luxury villa daytime exterior view with tropical palms and pool">
+          </div>
+
+          <!-- Foreground image (right, overlapping) -->
+          <div class="collage-img collage-img--fg" id="collage-fg">
+            <img src="assets/images/agent.png" alt="Alex Roy, Real Estate Agent">
+          </div>
+
+          <!-- Decorative 4-point star -->
+          <div class="collage-star" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2Z"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- RIGHT: Text Content -->
+        <div class="overview-content" id="overview-content">
+
+          <!-- Tag badge -->
+          <span class="overview-tag">Real Estate Agent</span>
+
+          <!-- Decorative star near heading -->
+          <div class="overview-star" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2Z"/>
+            </svg>
+          </div>
+
+          <!-- Heading -->
+          <h2 class="overview-heading">
+            Hi, I'm Alex Roy, Your<br>
+            Apartment Agent
+          </h2>
+
+          <!-- Description paragraphs -->
+          <p class="overview-para">
+            Hello, I'm Alex Roy, dedicated apartment agent at House. With years of experience in the real estate market, I am committed to finding you the perfect apartment that suits your needs and lifestyle. Whether you're looking for a cozy studio or spacious.
+          </p>
+          <p class="overview-para">
+            Discover the essence of luxury our exclusive property in Dallas, where
+            timeless elegance and modern best comfort converge.
+          </p>
+
+          <!-- CTA button -->
+          <a href="apartments.html" class="btn-view-property" id="btn-view-property">View Our Property</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== VILLA AMENITIES SECTION ===== -->
+    <section class="amenities-section" id="amenities">
+      <div class="amenities-inner">
+
+        <!-- Section header -->
+        <div class="amenities-header">
+          <span class="amenities-tag">Villa Amenities</span>
+          <h2 class="amenities-title">Our Property Amenities</h2>
+        </div>
+
+        <!-- Cards row -->
+        <div class="amenities-grid">
+
+          <!-- Card 1 — New Construction -->
+          <div class="amenity-card" id="amenity-card-1">
+            <div class="amenity-circle-wrap">
+              <div class="amenity-circle">
+                <img src="assets/images/collage_bg.png" alt="New Construction luxury property exterior">
+              </div>
+              <span class="amenity-num">01</span>
+            </div>
+            <h3 class="amenity-name">New Construction</h3>
+            <p class="amenity-desc">Discover the epitome of luxury living at Luxury, every detail.</p>
+          </div>
+
+          <!-- Card 2 — Swimming Pool (offset down) -->
+          <div class="amenity-card amenity-card--offset" id="amenity-card-2">
+            <div class="amenity-circle-wrap">
+              <div class="amenity-circle">
+                <img src="assets/images/amenity_pool.png" alt="Luxury infinity swimming pool">
+              </div>
+              <span class="amenity-num">02</span>
+            </div>
+            <h3 class="amenity-name">Swimming Pool</h3>
+            <p class="amenity-desc">Explore our meticulously best designed spaces and indulge.</p>
+          </div>
+
+          <!-- Card 3 — Fitness Facilities -->
+          <div class="amenity-card" id="amenity-card-3">
+            <div class="amenity-circle-wrap">
+              <div class="amenity-circle">
+                <img src="assets/images/amenity_fitness.png" alt="Premium fitness facilities and gym">
+              </div>
+              <span class="amenity-num">03</span>
+            </div>
+            <h3 class="amenity-name">Fitness Facilities</h3>
+            <p class="amenity-desc">Uncover the essence of luxury as you explore our exclusive.</p>
+          </div>
+
+          <!-- Card 4 — Eco Construction (offset down) -->
+          <div class="amenity-card amenity-card--offset" id="amenity-card-4">
+            <div class="amenity-circle-wrap">
+              <div class="amenity-circle">
+                <img src="assets/images/collage_fg.png" alt="Eco-friendly luxury construction">
+              </div>
+              <span class="amenity-num">04</span>
+            </div>
+            <h3 class="amenity-name">Eco Construction</h3>
+            <p class="amenity-desc">Step into sophistication and serenity at new construction.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BEST PROPERTIES SECTION ===== -->
+    <section class="props-section" id="floorplans">
+
+      <!-- Header -->
+      <div class="props-header">
+        <span class="props-tag">Our Best Properties</span>
+        <h2 class="props-heading">Explore Our Premier Of<br>Single Property Retreat</h2>
+      </div>
+
+      <!-- 2-column Bento grid -->
+      <div class="props-bento" id="props-bento">
+
+        <!-- LEFT COL, ROW 1: Slider image with arrows -->
+        <div class="pb-main" id="pb-main">
+          <img src="assets/images/hero_bg.png" id="pb-main-img" alt="Featured property">
+          <button class="pb-nav pb-nav--prev" id="pb-prev" aria-label="Previous property">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="pb-nav pb-nav--next" id="pb-next" aria-label="Next property">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+        <!-- LEFT COL, ROW 2: Stats card + video thumb -->
+        <div class="pb-bottom">
+          <!-- Gold stats card -->
+          <div class="pb-stats">
+            <div class="pb-stat-num">25+</div>
+            <p class="pb-stat-label">Years Of Experience</p>
+            <div class="pb-avatars">
+              <span class="pb-av" style="background:#7aa08c;"><img src="assets/images/agent.png" alt="Agent"></span>
+              <span class="pb-av" style="background:#8c7a6b;">SK</span>
+              <span class="pb-av" style="background:#7a6b8c;">MR</span>
+              <span class="pb-av pb-av--plus">+</span>
+            </div>
+            <p class="pb-clients">Our Happy Clients</p>
+          </div>
+          <!-- Video thumb -->
+          <div class="pb-video">
+            <img src="assets/images/interior_living.png" alt="Property interior tour">
+            <button class="pb-play" aria-label="Watch video tour">
+              <svg width="14" height="16" viewBox="0 0 14 16" fill="white"><path d="M1 1l12 7L1 15V1z"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT COL: Full-height large image (spans both rows) -->
+        <div class="pb-right" id="pb-right">
+          <img src="assets/images/collage_bg.png" id="pb-right-img" alt="Featured property exterior">
+
+          <!-- Decorative arc circles overlay -->
+          <div class="pb-arcs" aria-hidden="true">
+            <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="380" cy="60" r="280" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+              <circle cx="380" cy="60" r="200" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+              <circle cx="380" cy="60" r="130" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            </svg>
+          </div>
+
+          <!-- Decorative wavy lines (far right edge) -->
+          <div class="pb-waves" aria-hidden="true">
+            <svg viewBox="0 0 80 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5,0 Q30,120 5,240 Q-20,360 5,480"   stroke="rgba(0,0,0,0.18)" stroke-width="1.2" fill="none"/>
+              <path d="M18,0 Q43,120 18,240 Q-7,360 18,480"  stroke="rgba(0,0,0,0.18)" stroke-width="1.2" fill="none"/>
+              <path d="M31,0 Q56,120 31,240 Q6,360 31,480"   stroke="rgba(0,0,0,0.18)" stroke-width="1.2" fill="none"/>
+              <path d="M44,0 Q69,120 44,240 Q19,360 44,480"  stroke="rgba(0,0,0,0.18)" stroke-width="1.2" fill="none"/>
+              <path d="M57,0 Q82,120 57,240 Q32,360 57,480"  stroke="rgba(0,0,0,0.18)" stroke-width="1.2" fill="none"/>
+              <path d="M70,0 Q95,120 70,240 Q45,360 70,480"  stroke="rgba(0,0,0,0.18)" stroke-width="1.2" fill="none"/>
+            </svg>
+          </div>
+
+          <!-- Floating property info card -->
+          <div class="pb-info-card" id="pb-info-card">
+            <div class="pb-info-text">
+              <h4 class="pb-info-title" id="pb-info-title">Luxury Suite Villa</h4>
+              <div class="pb-info-specs">
+                <span class="pb-spec">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16M2 8h20M2 17h20M22 8v12M7 8V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/></svg>
+                  <span id="pb-spec-beds">x2</span>
+                </span>
+                <span class="pb-spec">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 18a4 4 0 0 0 16 0v-4H4v4zM2 14h20"/></svg>
+                  <span id="pb-spec-baths">x2</span>
+                </span>
+                <span class="pb-spec">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>
+                  <span id="pb-spec-area">2000 sq</span>
+                </span>
+              </div>
+            </div>
+            <a href="apartment-single.html" class="pb-info-link" id="pb-info-link" aria-label="View property">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Sparkle star -->
+      <div class="pb-sparkle" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2Z"/></svg>
+      </div>
+
+    </section>
+
+    <!-- ===== BUILDING GALLERY / 360° SECTION ===== -->
+    <section class="gallery360-section" id="gallery">
+
+      <!-- Faded building background overlay -->
+      <div class="gallery360-bg-img" aria-hidden="true">
+        <img src="assets/images/collage_bg.png" alt="">
+      </div>
+
+      <!-- Dark green gradient overlay on top of bg -->
+      <div class="gallery360-overlay" aria-hidden="true"></div>
+
+      <!-- Header -->
+      <div class="gallery360-header">
+        <span class="gallery360-tag">Building Gallery</span>
+        <h2 class="gallery360-title">Residence Building View</h2>
+      </div>
+
+      <!-- Viewer + right decorative panel -->
+      <div class="gallery360-body">
+
+        <!-- Momento360 iframe embed -->
+        <div class="gallery360-viewer-wrap">
+          <div class="gallery360-viewer">
+            <iframe
+              id="gallery360-iframe"
+              src="https://momento360.com/e/u/a9b53aa8f8b0403ba7a4e18243aabc66?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=medium&display-plan=1"
+              frameborder="0"
+              allowfullscreen
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; xr-spatial-tracking"
+              title="360° Residence Building Tour"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Right: decorative waves + sparkle stars -->
+        <div class="gallery360-deco" aria-hidden="true">
+
+          <!-- Wavy lines -->
+          <svg class="gallery360-waves" viewBox="0 0 100 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8,0 Q38,100 8,200 Q-22,300 8,400"   stroke="#222" stroke-width="1.4" fill="none"/>
+            <path d="M22,0 Q52,100 22,200 Q-8,300 22,400"  stroke="#222" stroke-width="1.4" fill="none"/>
+            <path d="M36,0 Q66,100 36,200 Q6,300 36,400"   stroke="#222" stroke-width="1.4" fill="none"/>
+            <path d="M50,0 Q80,100 50,200 Q20,300 50,400"  stroke="#222" stroke-width="1.4" fill="none"/>
+            <path d="M64,0 Q94,100 64,200 Q34,300 64,400"  stroke="#222" stroke-width="1.4" fill="none"/>
+            <path d="M78,0 Q108,100 78,200 Q48,300 78,400" stroke="#222" stroke-width="1.4" fill="none"/>
+          </svg>
+
+          <!-- Large sparkle star -->
+          <div class="gallery360-star gallery360-star--lg">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2Z"/></svg>
+          </div>
+
+          <!-- Small sparkle star (bottom) -->
+          <div class="gallery360-star gallery360-star--sm">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2Z"/></svg>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ===== CLIENT FEEDBACK SECTION ===== -->
+    <section class="feedback-section" id="feedback">
+      <div class="feedback-container">
+        
+        <!-- LEFT COLUMN -->
+        <div class="fb-left">
+          <span class="fb-tag">CLIENT FEEDBACK</span>
+          <h2 class="fb-heading">Hear What Our Client<br>Say About Property</h2>
+          <p class="fb-desc">Indulge in the epitome of luxury living at Luxury, where every amenity is meticulously designed to elevate your lifestyle.</p>
+          <a href="blog.html" class="fb-btn">View All Testimonials</a>
+
+          <div class="fb-video">
+            <img src="assets/images/hero_bg.png" alt="Client testimonial video">
+            <button class="fb-play-btn" aria-label="Play video">
+              <svg width="18" height="20" viewBox="0 0 14 16" fill="#111"><path d="M1 1l12 7L1 15V1z"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="fb-right-wrap">
+          <div class="fb-right">
+            
+            <div class="fb-scroll-area" id="fb-scroll-area">
+              
+              <!-- Review Card 1 -->
+              <div class="fb-card">
+                <div class="fb-card-header">
+                  <div class="fb-author">
+                    <img src="assets/images/agent.png" alt="Alexy Queen" class="fb-avatar">
+                    <div class="fb-author-info">
+                      <h4 class="fb-name">Alexy Queen</h4>
+                      <span class="fb-role">Happy Client</span>
+                    </div>
+                  </div>
+                  <div class="fb-quote-icon">99</div>
+                </div>
+                <h5 class="fb-review-title">Highly recommend Suite Luxury Suite Villa!</h5>
+                <p class="fb-review-text">“After staying at Luxury, I can confidently say it was one of the most luxurious best experiences of luxury villa.”</p>
+                <div class="fb-stars">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#ccc"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+              </div>
+
+              <!-- Review Card 2 -->
+              <div class="fb-card">
+                <div class="fb-card-header">
+                  <div class="fb-author">
+                    <img src="assets/images/agent.png" alt="Jofra Archer" class="fb-avatar" style="filter: hue-rotate(90deg);">
+                    <div class="fb-author-info">
+                      <h4 class="fb-name">Jofra Archer</h4>
+                      <span class="fb-role">Happy Client</span>
+                    </div>
+                  </div>
+                  <div class="fb-quote-icon">99</div>
+                </div>
+                <h5 class="fb-review-title">Unforgettable Experience Of Luxury & Comfort!</h5>
+                <p class="fb-review-text">"Celebrated my anniversary at Property Villa, and it was beyond magical. The attention to detail, the of serene."</p>
+                <div class="fb-stars">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#ccc"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+              </div>
+
+              <!-- Review Card 3 -->
+              <div class="fb-card">
+                <div class="fb-card-header">
+                  <div class="fb-author">
+                    <img src="assets/images/agent.png" alt="Sarah Jenkins" class="fb-avatar" style="filter: hue-rotate(180deg);">
+                    <div class="fb-author-info">
+                      <h4 class="fb-name">Sarah Jenkins</h4>
+                      <span class="fb-role">Happy Client</span>
+                    </div>
+                  </div>
+                  <div class="fb-quote-icon">99</div>
+                </div>
+                <h5 class="fb-review-title">Best modern property we've seen.</h5>
+                <p class="fb-review-text">"The view is absolutely stunning, and the property management was always available for our needs."</p>
+                <div class="fb-stars">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+              </div>
+
+              <!-- Review Card 4 -->
+              <div class="fb-card">
+                <div class="fb-card-header">
+                  <div class="fb-author">
+                    <img src="assets/images/agent.png" alt="Michael Scott" class="fb-avatar" style="filter: hue-rotate(270deg);">
+                    <div class="fb-author-info">
+                      <h4 class="fb-name">Michael Scott</h4>
+                      <span class="fb-role">Happy Client</span>
+                    </div>
+                  </div>
+                  <div class="fb-quote-icon">99</div>
+                </div>
+                <h5 class="fb-review-title">Incredible Amenities and Service!</h5>
+                <p class="fb-review-text">"The swimming pool and fitness facilities are top-notch. It truly feels like a resort living experience."</p>
+                <div class="fb-stars">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+              </div>
+
+              <!-- Review Card 5 -->
+              <div class="fb-card">
+                <div class="fb-card-header">
+                  <div class="fb-author">
+                    <img src="assets/images/agent.png" alt="Emily Davis" class="fb-avatar" style="filter: hue-rotate(45deg);">
+                    <div class="fb-author-info">
+                      <h4 class="fb-name">Emily Davis</h4>
+                      <span class="fb-role">Happy Client</span>
+                    </div>
+                  </div>
+                  <div class="fb-quote-icon">99</div>
+                </div>
+                <h5 class="fb-review-title">A true architectural masterpiece.</h5>
+                <p class="fb-review-text">"Every detail of the villa showcases elegance. The booking process was smooth and the management was very responsive."</p>
+                <div class="fb-stars">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA500"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          
+          <!-- Navigation Controls -->
+          <div class="fb-controls">
+            <button class="fb-control-btn fb-control-up" id="fb-up" aria-label="Scroll up">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+            </button>
+            <button class="fb-control-btn fb-control-down" id="fb-down" aria-label="Scroll down">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== CTA / SCHEDULE TOUR ===== -->
+    <section class="cta-section">
+      <div class="cta-container">
+        
+        <!-- Left: Image Collage -->
+        <div class="cta-left">
+          <!-- Wavy lines behind -->
+          <svg class="cta-waves" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50,0 Q150,100 50,200 Q-50,300 50,400" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="none"/>
+            <path d="M70,0 Q170,100 70,200 Q-30,300 70,400" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="none"/>
+            <path d="M90,0 Q190,100 90,200 Q-10,300 90,400" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="none"/>
+            <path d="M110,0 Q210,100 110,200 Q10,300 110,400" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="none"/>
+            <path d="M130,0 Q230,100 130,200 Q30,300 130,400" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="none"/>
+          </svg>
+
+          <!-- Images -->
+          <div class="cta-img cta-img-1">
+            <img src="assets/images/collage_bg.png" alt="Property Exterior">
+          </div>
+          <div class="cta-img cta-img-2">
+            <img src="assets/images/collage_fg.png" alt="Modern House">
+          </div>
+
+          <!-- Sparkle stars -->
+          <div class="cta-star cta-star-1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2Z"/></svg></div>
+          <div class="cta-star cta-star-2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2Z"/></svg></div>
+          <div class="cta-star cta-star-3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2Z"/></svg></div>
+        </div>
+
+        <!-- Right: Text Content -->
+        <div class="cta-right">
+          <span class="cta-tag">SCHEDULE A TOUR</span>
+          <h2 class="cta-title">Home Waiting For You<br>Here Schedule A Tour</h2>
+          <p class="cta-desc">Indulge in the epitome of luxury living at Luxury, where every amenity is meticulously designed to elevate your lifestyle.</p>
+          
+          <div class="cta-actions">
+            <a href="contact.html" class="cta-btn">Schedule A Visit</a>
+            <button class="cta-video-btn" aria-label="Watch Video">
+              <span class="cta-play-icon">
+                <svg width="12" height="14" viewBox="0 0 14 16" fill="#1a4133"><path d="M1 1l12 7L1 15V1z"/></svg>
+              </span>
+              <span class="cta-video-text">Video</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== BLOG SECTION ===== -->
+    <section class="blog-section">
+      <div class="blog-header">
+        <span class="blog-tag">OUR BLOG</span>
+        <h2 class="blog-title">Our News & Articles</h2>
+      </div>
+
+      <div class="blog-grid">
+        
+        <!-- Blog Card 1 -->
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="assets/images/hero_bg.png" alt="House">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span class="blog-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                Joe Root
+              </span>
+              <span class="blog-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                16 April, 2024
+              </span>
+            </div>
+            <h4 class="blog-heading"><a href="blog-single.html">How Luxury Suite Offers the Perfect Blend the Comfort</a></h4>
+            <a href="blog-single.html" class="blog-read-more">Read More <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="assets/images/collage_fg.png" alt="Modern Mansion">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span class="blog-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                Joe Root
+              </span>
+              <span class="blog-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                16 April, 2024
+              </span>
+            </div>
+            <h4 class="blog-heading"><a href="blog-single.html">Guest Spotlight: Memorable Moments at Luxury Suite Villa</a></h4>
+            <a href="blog-single.html" class="blog-read-more">Read More <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="assets/images/collage_bg.png" alt="Classic House">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span class="blog-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                Joe Root
+              </span>
+              <span class="blog-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                16 April, 2024
+              </span>
+            </div>
+            <h4 class="blog-heading"><a href="blog-single.html">Behind the Scenes: The Art of Creating Luxury Suite Villa</a></h4>
+            <a href="blog-single.html" class="blog-read-more">Read More <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CONTACT & FOOTER SECTION ===== -->
+  <footer class="site-footer" id="contact">
+    
+    <!-- Background image and dark overlay -->
+    <div class="foot-bg">
+      <img src="assets/images/interior_living.png" alt="">
+      <div class="foot-overlay"></div>
+    </div>
+
+    <div class="foot-container">
+      
+      <!-- Contact Block -->
+      <div class="contact-block">
+        
+        <!-- Left: Form -->
+        <div class="contact-form-wrap">
+          <h3 class="contact-title">Send Us A Message</h3>
+          <form class="contact-form" onsubmit="event.preventDefault();">
+            <div class="form-row">
+              <input type="text" placeholder="Your Name*" required>
+              <input type="tel" placeholder="Mobile Number*" required>
+            </div>
+            <textarea placeholder="Your Message*" rows="4" required></textarea>
+            <div class="form-submit-wrap">
+              <button type="submit" class="contact-submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: 4 Images Collage -->
+        <div class="contact-images">
+          <img src="assets/images/hero_bg.png" alt="Prop 1" class="c-img c-img-1">
+          <img src="assets/images/collage_bg.png" alt="Prop 2" class="c-img c-img-2">
+          <img src="assets/images/collage_fg.png" alt="Prop 3" class="c-img c-img-3">
+          <img src="assets/images/interior_living.png" alt="Prop 4" class="c-img c-img-4">
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom White Card -->
+      <div class="foot-card">
+        
+        <div class="foot-main">
+          <!-- Logo -->
+          <div class="foot-brand">
+            <div class="foot-logo-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            </div>
+            <span class="foot-logo-text">HOSUE</span>
+          </div>
+
+          <!-- Links col 1 -->
+          <ul class="foot-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="apartments.html">Properties</a></li>
+            <li><a href="index.html#gallery">Gallery</a></li>
+          </ul>
+
+          <!-- Links col 2 -->
+          <ul class="foot-nav">
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Pages</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+
+          <!-- Contact Info -->
+          <div class="foot-info">
+            <div class="foot-info-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>65, Brand Tower<br>New York, USA</span>
+            </div>
+            <div class="foot-info-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>123-456-7890</span>
+            </div>
+          </div>
+
+          <!-- Socials -->
+          <div class="foot-socials">
+            <a href="contact.html" aria-label="Facebook">f</a>
+            <a href="contact.html" aria-label="Google Plus">G+</a>
+            <a href="contact.html" aria-label="LinkedIn">in</a>
+            <a href="contact.html" aria-label="YouTube">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29.03 29.03 0 0 0 1 11.75a29.03 29.03 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29.03 29.03 0 0 0 .46-5.33 29.03 29.03 0 0 0-.46-5.33zM9.75 15.02V8.48l6.5 3.27-6.5 3.27z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Divider -->
+        <div class="foot-divider"></div>
+        
+        <!-- Copyright -->
+        <div class="foot-copy">
+          <p>© 2026 HOSUE. All rights reserved. Developed with premium architecture.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="assets/js/hosue.js"></script>
+</body>
+</html>
